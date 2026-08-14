@@ -1,0 +1,83 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+genv/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Environment variables
+.env
+
+# Local Vector Store
+index.faiss
+metadata.pkl
+
+# Data
+
+
+# IDEs
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+enterprise_env
+
+commands.md
+
+.logfire
+
+tenvv
+
+# Claude Code memory & session data
+.claude/
+
+# Logs
+*.log
+
+# Redis local dump
+dump.rdb
+
+# Local datasets
+DATA/
+
+# Generated processed data
+processed_data/
+
+# Personal research notebooks
+notebooks/
+
+# AWS / Deployment - local only
+.aws/
+aws.md
+deployment_plan.md
+scripts/aws_deploy_env.sh
+scripts/aws_deploy_state.sh
+scripts/aws_secret_arns.sh
+scripts/create_aws_secrets.py
+scripts/destroy_aws_deployment.sh
+scripts/render_task_defs.py
+
+# Deployment documentation
+.gcloudignore   
